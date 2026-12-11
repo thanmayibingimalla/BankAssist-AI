@@ -1,0 +1,33 @@
+ 
+BANKING CUSTOMER SUPPORT KNOWLEDGE BASE
+Document: banking_faq.txt
+
+1. BANK TRANSFER STATUS
+Customers can check the status of a bank transfer through their bank's official mobile application or internet banking portal.
+If a transfer status is unclear, customers should check the transaction history and transaction reference number.
+For unresolved transfer issues, customers should contact their bank through its official support channel.
+
+2. BALANCE NOT UPDATED AFTER TRANSFER
+Sometimes the displayed account balance may not immediately reflect a transaction.
+Customers should review their transaction history and verify the transaction status.
+If the balance remains incorrect, contact the bank using its official support channel.
+
+3. CARD PAYMENT DECLINED
+A card payment may be declined for several reasons, including insufficient available balance, card restrictions, or a transaction security check.
+Customers should check their card status and contact their bank if the problem continues.
+
+4. LOST OR STOLEN CARD
+Customers should immediately use their bank's official application or support channel to report a lost or stolen card and request assistance with blocking it.
+
+5. REFUND STATUS
+Customers should check their transaction history and the merchant's refund confirmation.
+If a refund has not appeared, contact the merchant or bank through official support channels with the relevant transaction reference.
+
+6. ACCOUNT ACCESS
+Customers having trouble accessing online banking should use the bank's official account recovery process.
+Never share passwords, PINs, or OTPs with anyone.
+
+7. BANKING SECURITY
+Never share your OTP, PIN, password, CVV, or complete card details.
+Use only official banking applications and websites.
+Contact the bank immediately if you notice suspicious account activity.

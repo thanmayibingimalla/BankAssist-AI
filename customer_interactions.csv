@@ -1,0 +1,14 @@
+Category,Queries,AI_Responses,Escalations,Timestamp
+Card Related,0,0,1,2026-12-08 14:11:26
+balance_not_updated_after_bank_transfer,1,1,0,2026-12-08 14:13:44
+Transaction Related,0,0,1,2026-12-08 14:17:11
+topping_up_by_card,1,1,0,2026-12-08 14:27:09
+card_arrival,1,1,0,2026-12-08 19:04:52
+age_limit,1,1,0,2026-12-08 19:09:23
+card_arrival,1,1,0,2026-12-08 19:13:46
+pending_card_payment,1,1,0,2026-12-08 19:20:23
+Transaction Related,0,0,1,2026-12-08 19:54:34
+Loan Related,0,0,1,2026-12-08 19:55:10
+age_limit,1,1,0,2026-12-08 19:55:46
+Card Related,0,0,1,2026-12-08 20:25:52
+declined_cash_withdrawal,1,1,0,2026-12-11 19:41:18
